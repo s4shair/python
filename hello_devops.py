@@ -15,3 +15,4 @@ def get_system_info():
 if __name__ == "__main__":
     info = get_system_info()
     print(f"Hello DevOps! I'm {info['user']} on {info['hostname']}")
+
